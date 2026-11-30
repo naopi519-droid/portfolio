@@ -1,0 +1,1 @@
+document.querySelector('#test').addEventListener('click',()=>{document.querySelector('#result').textContent='JavaScriptが正常に動作しました。';});
